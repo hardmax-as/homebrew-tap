@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "tamok" do
-  version "0.3.6"
-  sha256 "37912c3d7a1544bd1a6da8c82ae66574e55985a7f485c679498cb98933761cb2"
+  version "0.3.7"
+  sha256 "436b77958f2f9c86b5436f1ebdee1c6524b757661841ff0e99eb9ed828825ce9"
 
   url "https://github.com/hardmax-as/tamok/releases/download/v#{version}/Tamok-Workspace-#{version}.dmg",
       verified: "github.com/hardmax-as/tamok/"
